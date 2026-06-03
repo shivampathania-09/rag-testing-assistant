@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is exploratory testing?",
+    "answer": "Exploratory testing is a hands-on approach in which testers are involved in minimum planning and maximum test execution. It involves simultaneous learning, test design, and test execution."
+  },
+  {
+    "question": "Explain Regression Testing.",
+    "answer": "Regression testing is executed to verify that a recent code change has not adversely affected existing features. It ensures new code does not break old code."
+  },
+  {
+    "question": "What is the difference between Verification and Validation?",
+    "answer": "Verification ensures the product is being built right (reviews, walkthroughs), while Validation ensures the right product is built (actual testing)."
+  },
+  {
+    "question": "How do you prioritize test cases?",
+    "answer": "Test cases are prioritized based on business impact, risk factors, frequency of use, and complexity of the feature."
+  }
+]

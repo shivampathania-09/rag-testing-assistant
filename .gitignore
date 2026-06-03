@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables & Secrets (NEVER UPLOAD)
+.env
+.env.local
+.secrets/
+
+# Application Logs (Ephemeral)
+logs/
+data/chat_logs/
+data/feedback.json
+
+# Cache & Local Vector Databases (NEVER UPLOAD)
+*.pkl
+data/question_embeddings.pkl
+data/chroma_db/
+
+# Future enhancements (Local LLMs)
+models/
+*.bin
+*.gguf
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
